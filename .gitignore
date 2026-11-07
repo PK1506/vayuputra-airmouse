@@ -1,0 +1,48 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# YOLO models and outputs
+*.pt
+*.onnx
+runs/
+datasets/
+
+# React / Node
+node_modules/
+dist/
+.vite/
+
+# Build files and logs
+build/
+*.log
+
+# Downloaded third-party dependency
+frontend/Micro-XRCE-DDS-Agent/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary and backup files
+*.backup
+*.save
+*.save.*
+*.before-*
+*~
+backend/main_backup.py
+backend/main_broken_31oct.py
+backend/bus.jpg
+frontend/=
+
+# Old backend versions
+*.safety-backup
+backend/main_before_*.py
