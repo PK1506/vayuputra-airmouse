@@ -1,0 +1,1218 @@
+/* =========================================
+   GLOBAL
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0b0f14;
+  color: #e6edf3;
+}
+
+button,
+select,
+textarea {
+  font-family: inherit;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.header {
+  width: 100%;
+  height: 78px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 30px;
+
+  background: #0f141b;
+  border-bottom: 1px solid #202832;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo-icon {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #10252a;
+  border: 1px solid #16464c;
+  border-radius: 10px;
+
+  font-size: 21px;
+}
+
+.header-left h1 {
+  margin: 0;
+
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.header-left span {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #71808f;
+
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.header-status {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.status-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #21c76b;
+
+  font-size: 12px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+  background: #21c76b;
+}
+
+.time {
+  display: flex;
+  flex-direction: column;
+
+  text-align: right;
+
+  color: #dce3ea;
+  font-size: 14px;
+}
+
+.time small {
+  margin-top: 4px;
+
+  color: #71808f;
+  font-size: 9px;
+}
+
+
+/* =========================================
+   MAIN DASHBOARD
+========================================= */
+
+.dashboard {
+  width: 100%;
+
+  display: grid;
+
+  /*
+    12-column layout
+
+    Top:
+    Live Video     = 4 columns
+    Mission Map    = 4 columns
+    Mission Control= 4 columns
+
+    Bottom:
+    Drone Status       = 3 columns
+    Additional Controls= 3 columns
+    Mission Summary    = 3 columns
+    Mission Alerts     = 3 columns
+  */
+
+  grid-template-columns:
+    repeat(12, minmax(0, 1fr));
+
+  gap: 16px;
+
+  padding: 20px;
+}
+
+
+/* =========================================
+   COMMON PANEL
+========================================= */
+
+.panel {
+  width: 100%;
+
+  background: #10161d;
+
+  border: 1px solid #202a34;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+
+  min-width: 0;
+}
+
+
+/* =========================================
+   TOP THREE PANELS
+========================================= */
+
+.live-video {
+  grid-column: span 4;
+
+  height: 530px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.mission-map {
+  grid-column: span 4;
+
+  height: 530px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.mission-control {
+  grid-column: span 4;
+
+  height: 530px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* =========================================
+   COMMON PANEL HEADER
+========================================= */
+
+.panel-header {
+  min-height: 80px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 16px 18px;
+
+  border-bottom: 1px solid #202a34;
+}
+
+.panel-header h2 {
+  margin: 0;
+
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.panel-header span {
+  display: block;
+
+  margin-top: 6px;
+
+  color: #71808f;
+
+  font-size: 10px;
+}
+
+
+/* =========================================
+   LIVE VIDEO
+========================================= */
+
+.live-indicator {
+  display: flex !important;
+  align-items: center;
+  gap: 6px;
+
+  color: #21c76b !important;
+}
+
+.live-indicator span {
+  width: 7px;
+  height: 7px;
+
+  margin: 0;
+
+  background: #21c76b;
+
+  border-radius: 50%;
+}
+
+.video-screen {
+  position: relative;
+
+  flex: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #070a0e;
+
+  border-bottom: 1px solid #202a34;
+}
+
+.camera-icon {
+  position: absolute;
+
+  top: 18px;
+  left: 18px;
+
+  font-size: 20px;
+
+  opacity: 0.45;
+}
+
+.recording {
+  position: absolute;
+
+  top: 18px;
+  right: 18px;
+
+  color: #ff4d4d;
+
+  font-size: 10px;
+}
+
+.video-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+}
+
+.video-message strong {
+  color: #84919f;
+
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.video-message small {
+  margin-top: 8px;
+
+  color: #4f5c69;
+
+  font-size: 10px;
+}
+
+.video-footer {
+  height: 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 15px;
+
+  color: #6f7c89;
+
+  font-size: 9px;
+}
+
+
+/* =========================================
+   MISSION MAP
+========================================= */
+
+.map-status {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #21c76b;
+
+  font-size: 10px;
+}
+
+.map-status::before {
+  content: "";
+
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: #21c76b;
+}
+
+.map-area {
+  position: relative;
+
+  flex: 1;
+
+  overflow: hidden;
+
+  background-color: #17232a;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 255, 255, 0.04) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.04) 1px,
+      transparent 1px
+    );
+
+  background-size: 40px 40px;
+}
+
+.map-placeholder {
+  position: absolute;
+
+  left: 50%;
+  top: 50%;
+
+  transform: translate(-50%, -50%);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+
+  color: #64727f;
+}
+
+.map-icon {
+  margin-bottom: 8px;
+
+  font-size: 30px;
+}
+
+.map-placeholder strong {
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.map-placeholder small {
+  margin-top: 7px;
+
+  color: #505e6b;
+
+  font-size: 9px;
+}
+
+
+/* =========================================
+   DRONE MARKER
+========================================= */
+
+.drone-marker {
+  position: absolute;
+
+  left: 47%;
+  top: 48%;
+
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #10252a;
+
+  border: 2px solid #21c76b;
+
+  border-radius: 50%;
+
+  font-size: 18px;
+
+  box-shadow: 0 0 15px rgba(33, 199, 107, 0.3);
+}
+
+
+/* =========================================
+   WAYPOINTS
+========================================= */
+
+.waypoint {
+  position: absolute;
+
+  width: 25px;
+  height: 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #17232c;
+
+  border: 2px solid #5f7180;
+
+  border-radius: 50%;
+
+  color: #dce3ea;
+
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.waypoint-1 {
+  left: 18%;
+  top: 25%;
+}
+
+.waypoint-2 {
+  left: 30%;
+  top: 62%;
+}
+
+.waypoint-3 {
+  left: 50%;
+  top: 30%;
+}
+
+.waypoint-4 {
+  left: 68%;
+  top: 62%;
+}
+
+.waypoint-5 {
+  left: 82%;
+  top: 25%;
+}
+
+
+/* =========================================
+   MAP FOOTER
+========================================= */
+
+.map-footer {
+  height: 65px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  border-top: 1px solid #202a34;
+}
+
+.map-footer div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.map-footer span {
+  color: #687684;
+
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.map-footer strong {
+  margin-top: 5px;
+
+  color: #dce3ea;
+
+  font-size: 12px;
+}
+
+
+/* =========================================
+   MISSION CONTROL
+========================================= */
+
+.mission-status {
+  padding: 6px 10px;
+
+  border: 1px solid #245d43;
+
+  border-radius: 5px;
+
+  color: #21c76b;
+
+  font-size: 9px;
+}
+
+.mission-content {
+  flex: 1;
+
+  padding: 18px;
+
+  overflow-y: auto;
+}
+
+
+/* =========================================
+   MISSION INFO
+========================================= */
+
+.mission-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 12px 0;
+
+  border-bottom: 1px solid #1c252e;
+}
+
+.mission-info span {
+  color: #71808f;
+
+  font-size: 9px;
+}
+
+.mission-info strong {
+  max-width: 60%;
+
+  color: #dce3ea;
+
+  font-size: 10px;
+
+  text-align: right;
+}
+
+
+/* =========================================
+   UPLOAD KML
+========================================= */
+
+.upload-box {
+  margin-top: 18px;
+
+  min-height: 125px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  border: 1px dashed #34424f;
+
+  border-radius: 7px;
+}
+
+.upload-box div {
+  margin-bottom: 8px;
+
+  font-size: 25px;
+}
+
+.upload-box strong {
+  color: #dce3ea;
+
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.upload-box small {
+  margin-top: 6px;
+
+  color: #687684;
+
+  font-size: 9px;
+}
+
+
+/* =========================================
+   MISSION PROGRESS
+========================================= */
+
+.progress-section {
+  margin-top: 20px;
+}
+
+.progress-title {
+  display: flex;
+  justify-content: space-between;
+
+  font-size: 9px;
+}
+
+.progress-title span {
+  color: #71808f;
+}
+
+.progress-title strong {
+  color: #21c76b;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 6px;
+
+  margin-top: 9px;
+
+  background: #1d2730;
+
+  border-radius: 5px;
+
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 0%;
+  height: 100%;
+
+  background: #21c76b;
+}
+
+
+/* =========================================
+   MISSION BUTTONS
+========================================= */
+
+.mission-buttons {
+  display: flex;
+
+  gap: 10px;
+
+  margin-top: 20px;
+}
+
+.mission-buttons button {
+  flex: 1;
+
+  height: 40px;
+
+  border-radius: 6px;
+
+  font-size: 9px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.start-button {
+  background: #164b35;
+
+  border: 1px solid #21c76b;
+
+  color: #48e38a;
+}
+
+.abort-button {
+  background: #351b1b;
+
+  border: 1px solid #733737;
+
+  color: #ff7070;
+}
+
+.start-button:hover {
+  background: #1c6345;
+}
+
+.abort-button:hover {
+  background: #4a2424;
+}
+
+
+/* =========================================
+   BOTTOM PANELS
+========================================= */
+
+.bottom-panel {
+  width: 100%;
+  height: 220px;
+
+  min-width: 0;
+
+  padding: 18px;
+}
+
+
+/* =========================================
+   BOTTOM GRID
+========================================= */
+
+.drone-status {
+  grid-column: span 3;
+}
+
+.additional-controls {
+  grid-column: span 3;
+}
+
+.mission-summary {
+  grid-column: span 3;
+}
+
+.mission-alerts {
+  grid-column: span 3;
+}
+
+
+/* =========================================
+   DRONE OPERATIONS STATUS
+========================================= */
+
+.bottom-panel h2 {
+  margin: 0 0 18px 0;
+
+  color: #dce3ea;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  letter-spacing: 1px;
+}
+
+.operation-item {
+  display: flex;
+
+  gap: 10px;
+
+  margin-bottom: 18px;
+}
+
+.operation-item > span {
+  width: 8px;
+  height: 8px;
+
+  margin-top: 4px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+}
+
+.yellow-dot {
+  background: #e8bd22;
+}
+
+.blue-dot {
+  background: #3d8cff;
+}
+
+.operation-item div {
+  display: flex;
+  flex-direction: column;
+}
+
+.operation-item strong {
+  color: #dce3ea;
+
+  font-size: 10px;
+}
+
+.operation-item small {
+  margin-top: 5px;
+
+  color: #667583;
+
+  font-size: 9px;
+}
+
+.network {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.network strong {
+  color: #71808f;
+
+  font-size: 9px;
+}
+
+.network div {
+  display: flex;
+  gap: 5px;
+}
+
+.network span {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+
+  background: #21c76b;
+}
+
+
+/* =========================================
+   ADDITIONAL CONTROLS
+========================================= */
+
+.control-buttons {
+  display: flex;
+
+  gap: 10px;
+}
+
+.control-buttons button {
+  flex: 1;
+
+  height: 42px;
+
+  background: #173d80;
+
+  border: 1px solid #2454a0;
+
+  border-radius: 6px;
+
+  color: #dce3ea;
+
+  font-size: 9px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.control-buttons button:hover {
+  background: #204b98;
+}
+
+.control-row {
+  display: flex;
+
+  gap: 10px;
+
+  margin-top: 12px;
+}
+
+.control-row select,
+.control-row textarea {
+  width: 50%;
+
+  padding: 9px;
+
+  background: #0c1117;
+
+  border: 1px solid #26323e;
+
+  border-radius: 5px;
+
+  color: #9aa7b3;
+
+  font-size: 9px;
+
+  outline: none;
+}
+
+.control-row textarea {
+  resize: none;
+}
+
+
+/* =========================================
+   MISSION SUMMARY
+========================================= */
+
+.summary-grid {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 12px;
+}
+
+.summary-grid div {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 7px;
+
+  padding: 10px;
+
+  background: #0d1319;
+
+  border: 1px solid #1c2933;
+
+  border-radius: 6px;
+}
+
+.summary-grid span {
+  color: #758390;
+
+  font-size: 9px;
+}
+
+.summary-grid strong {
+  color: #dce3ea;
+
+  font-size: 15px;
+}
+
+
+/* =========================================
+   MISSION ALERTS
+========================================= */
+
+.alert-header {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+.alert-header h2 {
+  margin-bottom: 0;
+}
+
+.alert-header div {
+  display: flex;
+
+  gap: 10px;
+}
+
+.alert-header button {
+  background: none;
+
+  border: none;
+
+  color: #65727f;
+
+  font-size: 8px;
+
+  cursor: pointer;
+}
+
+.alert-header button:hover {
+  color: #9ba8b4;
+}
+
+.no-alerts {
+  height: 130px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: #3d8cff;
+
+  font-size: 10px;
+}
+
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0f14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #29343e;
+
+  border-radius: 5px;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1200px) {
+
+  .dashboard {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .live-video,
+  .mission-map,
+  .mission-control {
+    grid-column: span 2;
+  }
+
+  .drone-status,
+  .additional-controls,
+  .mission-summary,
+  .mission-alerts {
+    grid-column: span 3;
+  }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 750px) {
+
+  .dashboard {
+    grid-template-columns: 1fr;
+
+    padding: 12px;
+  }
+
+  .live-video,
+  .mission-map,
+  .mission-control,
+  .drone-status,
+  .additional-controls,
+  .mission-summary,
+  .mission-alerts {
+    grid-column: span 1;
+
+    height: auto;
+    min-height: 220px;
+  }
+
+  .live-video,
+  .mission-map,
+  .mission-control {
+    height: 500px;
+  }
+
+  .header {
+    height: auto;
+
+    padding: 15px;
+
+    flex-direction: column;
+
+    gap: 15px;
+  }
+
+  .header-status {
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 12px;
+  }
+
+  .time {
+    text-align: center;
+  }
+
+}
+/* =========================================
+   REAL OPENSTREETMAP
+========================================= */
+
+.mission-map .map-area {
+  padding: 0;
+  background: none;
+}
+
+.mission-map .leaflet-container {
+  width: 100%;
+  height: 100%;
+
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* =========================================
+   DRONE MAP ICON
+========================================= */
+
+.custom-drone-icon {
+  background: transparent;
+  border: none;
+}
+
+.drone-marker-real {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #10252a;
+
+  border: 2px solid #21c76b;
+
+  border-radius: 50%;
+
+  font-size: 20px;
+
+  box-shadow:
+    0 0 0 4px rgba(33, 199, 107, 0.15),
+    0 0 18px rgba(33, 199, 107, 0.5);
+}
+
+
+/* =========================================
+   WAYPOINT NUMBERS
+========================================= */
+
+.waypoint-number {
+  background: transparent;
+  border: none;
+}
+
+.waypoint-number div {
+  width: 22px;
+  height: 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #ffffff;
+
+  font-size: 10px;
+  font-weight: bold;
+
+  pointer-events: none;
+}
+
+
+/* =========================================
+   LEAFLET POPUP
+========================================= */
+
+.leaflet-popup-content-wrapper {
+  background: #10161d;
+  color: #dce3ea;
+
+  border: 1px solid #26323e;
+}
+
+.leaflet-popup-tip {
+  background: #10161d;
+}
+
+.leaflet-popup-content {
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.leaflet-popup-content strong {
+  color: #21c76b;
+}
