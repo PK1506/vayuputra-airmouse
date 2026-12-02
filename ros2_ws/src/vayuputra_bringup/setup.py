@@ -30,6 +30,8 @@ setup(
     license='Apache-2.0',
     tests_require=['pytest'],
     entry_points={
-        'console_scripts': [],
+        'console_scripts': [
+            'system_health_monitor = vayuputra_bringup.system_health_monitor_node:main',
+        ],
     },
 )
