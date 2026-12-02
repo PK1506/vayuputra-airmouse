@@ -36,6 +36,7 @@ setup(
     entry_points={
         'console_scripts': [
             'navigation_interface_node = vayuputra_navigation.navigation_interface_node:main',
+	    'obstacle_detector = vayuputra_navigation.obstacle_detector:main',
         ],
     },
 )
