@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import "./App.css";
 
 const API = "http://127.0.0.1:8000";
+const MAX_SURVIVORS = 6;
 
 const ROOMS = [
   { id: "R1", door: "D1", x: 23, y: 25, survivor: false },
@@ -1072,7 +1073,7 @@ function App() {
           </div>
 
           <span className="survivor-count">
-            {detectedSurvivors.length} / 2 FOUND
+            {detectedSurvivors.length} / {MAX_SURVIVORS} FOUND
           </span>
         </div>
 
@@ -1488,44 +1489,37 @@ function App() {
     );
   }
 
-  return (
-    <main className="gcs">
-      <TopBar />
+return (
+  <main className="gcs">
+    {TopBar()}
 
-      <div className="main-grid">
-        <CameraPanel />
-        <MapPanel />
-        <SurvivorPanel />
-      </div>
+    <div className="main-grid">
+      {CameraPanel()}
+      {MapPanel()}
+      {SurvivorPanel()}
+    </div>
 
-      <div className="middle-bar">
-        <RoomStatus />
+    <div className="middle-bar">
+      {RoomStatus()}
 
-        <div className="mission-progress">
-          <div className="progress-header">
-            <span>
-              {message}
-            </span>
+      <div className="mission-progress">
+        <div className="progress-header">
+          <span>{message}</span>
+          <strong>{progress}%</strong>
+        </div>
 
-            <strong>
-              {progress}%
-            </strong>
-          </div>
-
-          <div className="progress-track">
-            <div
-              className="progress-fill"
-              style={{
-                width: `${progress}%`,
-              }}
-            />
-          </div>
+        <div className="progress-track">
+          <div
+            className="progress-fill"
+            style={{ width: `${progress}%` }}
+          />
         </div>
       </div>
+    </div>
 
-      <BottomBar />
-    </main>
-  );
+    {BottomBar()}
+  </main>
+);
 }
 
 export default App;

@@ -1001,16 +1001,15 @@ button {
 
 .radar-line {
   position: absolute;
-
   width: 48%;
   height: 1px;
 
   background: #22d3ee;
+  box-shadow: 0 0 8px #22d3ee;
 
   transform-origin: left center;
 
-  animation:
-    radarSweep 3s linear infinite;
+  animation: radarSweep 4s linear infinite;
 
   left: 50%;
   top: 50%;
