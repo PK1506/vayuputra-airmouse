@@ -37,6 +37,7 @@ setup(
         'console_scripts': [
             'navigation_interface_node = vayuputra_navigation.navigation_interface_node:main',
 	    'obstacle_detector = vayuputra_navigation.obstacle_detector:main',
+            'obstacle_avoidance = vayuputra_navigation.obstacle_avoidance_node:main',
         ],
     },
 )
