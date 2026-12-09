@@ -1,0 +1,71 @@
+{
+  "audit_status": "passed",
+  "protocol_checks": {
+    "approved_dataset_root": true,
+    "one_person_class": true,
+    "scratch_only": true,
+    "shared_settings": true,
+    "fasterrcnn_initialization": true,
+    "optimizer_and_schedule": true,
+    "amp_settings": true,
+    "evaluation_settings": true
+  },
+  "initialization": {
+    "architecture": "torchvision.models.detection.fasterrcnn_resnet50_fpn",
+    "weights": null,
+    "weights_backbone": null,
+    "checkpoint_loaded": false,
+    "num_classes_including_background": 2,
+    "class_names": {
+      "0": "background",
+      "1": "person"
+    },
+    "seed": 20261103,
+    "parameter_count": 41352281,
+    "trainable_parameter_count": 41352281,
+    "initial_parameter_sha256": "b6c38ddcf714340c6d55d76852a3a5fbf412983a16a42e016fc1316c9c9744a1"
+  },
+  "dataset": {
+    "train": {
+      "images": 599,
+      "person_instances": 10153,
+      "image_directory": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/dataset/processed/benchmark_70_15_15/images/train",
+      "label_directory": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/dataset/processed/benchmark_70_15_15/labels/train",
+      "annotation_manifest_sha256": "ec4cded39d6c179fe18583b853fcb166f32a62e5fb26c462f926254101833812"
+    },
+    "val": {
+      "images": 129,
+      "person_instances": 2156,
+      "image_directory": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/dataset/processed/benchmark_70_15_15/images/val",
+      "label_directory": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/dataset/processed/benchmark_70_15_15/labels/val",
+      "annotation_manifest_sha256": "ff5009b0406901bf278eec57056e313e7ac3046823a94481e2ca708e564ab2fc"
+    }
+  },
+  "test_split_accessed": false,
+  "selection_metric": "validation mAP50-95",
+  "output_directory": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/training/benchmark_preflight_20261103/runs/fasterrcnn_r50fpn_phase3_final1",
+  "output_directory_absent": true,
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "free_bytes_before_training": 5979045888,
+    "total_bytes": 6088359936
+  },
+  "software": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "cuda_runtime": "12.8",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "gpu_capability": [
+      8,
+      6
+    ]
+  },
+  "warmup": {
+    "epochs": 3,
+    "start_factor": 0.3333333333333333,
+    "rationale": "LinearLR start_factor default made explicit; protocol specifies 3 warmup epochs but not the factor."
+  }
+}

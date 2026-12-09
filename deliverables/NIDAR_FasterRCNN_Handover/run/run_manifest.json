@@ -1,0 +1,107 @@
+{
+  "started_at_utc": "2026-11-05T10:50:21.642009+00:00",
+  "model": "fasterrcnn-r50-fpn",
+  "initialization": {
+    "architecture": "torchvision.models.detection.fasterrcnn_resnet50_fpn",
+    "weights": null,
+    "weights_backbone": null,
+    "checkpoint_loaded": false,
+    "num_classes_including_background": 2,
+    "class_names": {
+      "0": "background",
+      "1": "person"
+    },
+    "seed": 20261103,
+    "parameter_count": 41352281,
+    "trainable_parameter_count": 41352281,
+    "initial_parameter_sha256": "b6c38ddcf714340c6d55d76852a3a5fbf412983a16a42e016fc1316c9c9744a1"
+  },
+  "dataset": {
+    "train": {
+      "images": 599,
+      "person_instances": 10153,
+      "image_directory": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/dataset/processed/benchmark_70_15_15/images/train",
+      "label_directory": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/dataset/processed/benchmark_70_15_15/labels/train",
+      "annotation_manifest_sha256": "ec4cded39d6c179fe18583b853fcb166f32a62e5fb26c462f926254101833812"
+    },
+    "val": {
+      "images": 129,
+      "person_instances": 2156,
+      "image_directory": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/dataset/processed/benchmark_70_15_15/images/val",
+      "label_directory": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/dataset/processed/benchmark_70_15_15/labels/val",
+      "annotation_manifest_sha256": "ff5009b0406901bf278eec57056e313e7ac3046823a94481e2ca708e564ab2fc"
+    }
+  },
+  "protocol_yaml": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/training/benchmark_preflight_20261103/protocol.yaml",
+  "protocol_sha256": "83b6f17ac618cf5f8cf9ad3d28f3c3718c84405220b6caecc2ffba559ddf2b8d",
+  "optimizer_yaml": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/training/benchmark_preflight_20261103/optimizers.yaml",
+  "optimizer_sha256": "42c73cf603b6d8b364bca82a55a03d1b1cfd6b0ec7e97559b6d7c3ff5089371b",
+  "training_script": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/training/benchmark_preflight_20261103/train_fasterrcnn_r50fpn_phase3.py",
+  "training_script_sha256": "85981a2a560889923ca0b16903e700f5f6143a184415bc3541d7a717eb0cc1ff",
+  "training_config": {
+    "image_size": 640,
+    "batch_size": 1,
+    "maximum_epochs": 100,
+    "early_stopping_patience": 20,
+    "seed": 20261103,
+    "deterministic": true,
+    "optimizer": "SGD",
+    "learning_rate": 0.005,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "scheduler": "3-epoch LinearLR warmup followed by cosine annealing",
+    "warmup_start_factor": 0.3333333333333333,
+    "minimum_learning_rate": 5e-06,
+    "amp_dtype": "float16",
+    "grad_scaler_initial_scale": 8192.0,
+    "amp_nonfinite_gradient_policy": "Skip the optimizer update and let GradScaler back off; fail if the scale does not decrease.",
+    "diagnostics": {
+      "stage_level_timing": true,
+      "cuda_synchronize_before_and_after_stages": false,
+      "telemetry_interval_seconds": 30.0,
+      "thread_stack_dump_interval_seconds": 60.0,
+      "telemetry_metrics": [
+        "host_cpu_utilization_percent",
+        "process_cpu_utilization_percent",
+        "gpu_utilization_percent",
+        "gpu_allocated_bytes",
+        "gpu_reserved_bytes"
+      ]
+    },
+    "gradient_clipping_norm": 10.0,
+    "gradient_accumulation_steps": 1,
+    "horizontal_flip_probability": 0.5,
+    "validation_confidence_floor": 0.001,
+    "validation_confidence_operating_point": 0.25,
+    "validation_nms_iou": 0.7,
+    "validation_max_detections": 300,
+    "validation_iou_thresholds": [
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.8500000000000001,
+      0.9,
+      0.95
+    ],
+    "validation_ap_interpolation_points": 101
+  },
+  "software": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "cuda_runtime": "12.8",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "gpu_capability": [
+      8,
+      6
+    ]
+  },
+  "test_split_accessed": false,
+  "selection_split": "val"
+}

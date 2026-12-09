@@ -1,0 +1,86 @@
+[
+  {
+    "category": "DeprecationWarning",
+    "message": "`torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.",
+    "filename": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/.venv-gpu/lib/python3.12/site-packages/torch/jit/_script.py",
+    "lineno": 365
+  },
+  {
+    "category": "DeprecationWarning",
+    "message": "`torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.",
+    "filename": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/.venv-gpu/lib/python3.12/site-packages/torch/jit/_script.py",
+    "lineno": 365
+  },
+  {
+    "category": "DeprecationWarning",
+    "message": "`torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.",
+    "filename": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/.venv-gpu/lib/python3.12/site-packages/torch/jit/_script.py",
+    "lineno": 365
+  },
+  {
+    "category": "DeprecationWarning",
+    "message": "`torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.",
+    "filename": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/.venv-gpu/lib/python3.12/site-packages/torch/jit/_script.py",
+    "lineno": 365
+  },
+  {
+    "category": "DeprecationWarning",
+    "message": "`torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.",
+    "filename": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/.venv-gpu/lib/python3.12/site-packages/torch/jit/_script.py",
+    "lineno": 365
+  },
+  {
+    "category": "DeprecationWarning",
+    "message": "`torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.",
+    "filename": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/.venv-gpu/lib/python3.12/site-packages/torch/jit/_script.py",
+    "lineno": 365
+  },
+  {
+    "category": "DeprecationWarning",
+    "message": "`torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.",
+    "filename": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/.venv-gpu/lib/python3.12/site-packages/torch/jit/_script.py",
+    "lineno": 365
+  },
+  {
+    "category": "DeprecationWarning",
+    "message": "`torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.",
+    "filename": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/.venv-gpu/lib/python3.12/site-packages/torch/jit/_script.py",
+    "lineno": 365
+  },
+  {
+    "category": "DeprecationWarning",
+    "message": "`torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.",
+    "filename": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/.venv-gpu/lib/python3.12/site-packages/torch/jit/_script.py",
+    "lineno": 365
+  },
+  {
+    "category": "DeprecationWarning",
+    "message": "`torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.",
+    "filename": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/.venv-gpu/lib/python3.12/site-packages/torch/jit/_script.py",
+    "lineno": 365
+  },
+  {
+    "category": "DeprecationWarning",
+    "message": "`torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.",
+    "filename": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/.venv-gpu/lib/python3.12/site-packages/torch/jit/_script.py",
+    "lineno": 365
+  },
+  {
+    "category": "DeprecationWarning",
+    "message": "`torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.",
+    "filename": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/.venv-gpu/lib/python3.12/site-packages/torch/jit/_script.py",
+    "lineno": 365
+  },
+  {
+    "category": "DeprecationWarning",
+    "message": "`torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.",
+    "filename": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/.venv-gpu/lib/python3.12/site-packages/torch/jit/_script.py",
+    "lineno": 365
+  },
+  {
+    "category": "DeprecationWarning",
+    "message": "`torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.",
+    "filename": "/home/shirin/vscode/NIDAR-M6-Survivor-Detection/.venv-gpu/lib/python3.12/site-packages/torch/jit/_script.py",
+    "lineno": 365
+  }
+]
