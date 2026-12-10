@@ -13,15 +13,32 @@ slam_toolbox:
     max_laser_range: 30.0
 
     transform_publish_period: 0.02
-    map_update_interval: 2.0
+    map_update_interval: 0.5
     transform_timeout: 0.2
 
-    minimum_time_interval: 0.1
-    minimum_travel_distance: 0.1
-    minimum_travel_heading: 0.1
+    minimum_time_interval: 0.15
+    minimum_travel_distance: 0.25
+    minimum_travel_heading: 0.20
+
+    scan_buffer_size: 20
+    scan_buffer_maximum_scan_distance: 15.0
+    minimum_laser_range: 0.15
 
     use_scan_matching: true
     use_scan_barycenter: true
+    distance_variance_penalty: 1.5
+    angle_variance_penalty: 1.5
+    fine_search_angle_offset: 0.00349
+    coarse_search_angle_offset: 0.349
+    coarse_angle_resolution: 0.0349
+    link_match_minimum_response_fine: 0.60
+    link_scan_maximum_distance: 1.5
+
     do_loop_closing: true
+    loop_search_maximum_distance: 1.6
+    loop_match_minimum_chain_size: 20
+    loop_match_maximum_variance_coarse: 1.0
+    loop_match_minimum_response_coarse: 0.75
+    loop_match_minimum_response_fine: 0.85
 
     debug_logging: false

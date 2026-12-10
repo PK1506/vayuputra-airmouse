@@ -21,7 +21,14 @@ def generate_launch_description():
         executable='navigation_interface_node',
         name='navigation_interface_node',
         output='screen',
-        parameters=[config_file],
+        parameters=[config_file, {'use_sim_time': True}],
     )
 
-    return LaunchDescription([navigation_node])
+    flight_controller_node = Node(
+        package='vayuputra_navigation',
+        executable='autonomous_flight_controller',
+        name='autonomous_flight_controller',
+        output='screen',
+    )
+
+    return LaunchDescription([navigation_node, flight_controller_node])
